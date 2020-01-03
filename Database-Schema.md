@@ -13,20 +13,32 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `Server`
+## `Servers`
 
 | Column Name | Data Type | Details                        |
 | ----------- |:---------:| ------------------------------:|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null, indexed, unique      |
-| user_id     | integer   | not null, indexed, foreign key |
+| owner_id    | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * index on `name, unique: true`
 * index on `user_id`
+* index on `owner_id`
 * `user_id` references `Users`
+* `owner_id` references `Users`
 
-## `Message`
+## `Affiliations`
+| Column Name | Data Type | Details                        |
+| ----------- |:---------:| ------------------------------:|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| server_id   | integer   | not null, indexed, foreign key |
+* `user_id` references `Users`
+* `server_id` references `Servers`
+* index on `[user_id, server_id], unique: true`
+
+## `Messages`
 
 | Column Name | Data Type | Details                        |
 | ----------- |:---------:| ------------------------------:|
@@ -40,7 +52,7 @@
 * `author_id` references `Users`
 * `server_id` references `Server`
 
-## `Channel`
+## `Channels`
 
 | Column Name | Data Type | Details                        |
 | ----------- |:---------:| ------------------------------:|
@@ -54,13 +66,13 @@
 * index on `server_id`
 * `server_id` references `Server`
 
-## `Direct_Message`
+## `Direct_Messages`
 
 | Column Name | Data Type | Details                        |
 | ----------- |:---------:| ------------------------------:|
 | body        | text      | not null                       |
-| user_id_1   | integer   | not null, indexed              |
-| user_id_2   | integer   | not null, indexed              |
+| user_id_1   | integer   | not null, indexed, foreign key |
+| user_id_2   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * index on `[user_id_1, user_id_2], unique: true`
