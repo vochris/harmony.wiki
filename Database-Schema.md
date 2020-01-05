@@ -21,7 +21,7 @@
 | user_id_2   | integer   | not null, indexed, unique |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
-* index on `[user_id_1, user_id_2]`
+* index on `[user_id_1, user_id_2], unique: true`
 * `user_id_1` references `User`
 * `user_id_2` references `User`
 
@@ -46,9 +46,9 @@
 | server_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+* index on `[user_id, server_id], unique: true`
 * `user_id` references `Users`
 * `server_id` references `Servers`
-* index on `[user_id, server_id], unique: true`
 
 ## `Channels`
 
