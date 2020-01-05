@@ -45,27 +45,27 @@
       1200: {
         id: 1200,
         body: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-        author_id: 10
+        authorId: 10
       },
       1201: {
         id: 1201,
         body: "@here Do you guys want to play some Overwatch?",
-        author_id: 11
+        authorId: 12
       },
       1202: {
         id: 1202,
         body: "I'm down after I finish my homework!",
-        author_id: 12
+        authorId: 11
       },
       1203: {
         id: 1203,
-        body: "@CurrySoup Dude, how did you do #3 on today's homework?",
-        author_id: 11
+        body: "Dude, how did you do #3 on today's homework?",
+        authorId: 11
       },
       1204: {
         id: 7,
         body: "So I applied this specific formula to get another equation...",
-        author_id: 10
+        authorId: 10
       }
     },
     channels: {
@@ -73,19 +73,20 @@
         id: 30,
         name: "General",
         type: "Text",
-        server_id: 1
+        serverId: 1
       },
       31: {
         id: 31,
         name: "Game",
         type: "Voice",
-        server_id: 1
+        serverId: 1,
+        messages
       },
       30: {
         id: 32,
         name: "Study and Chill",
         type: "Voice",
-        server_id: 3
+        serverId: 3
       },
       33: {
         id: 33,
@@ -103,6 +104,9 @@
     login: ["Incorrect Username and/or Password"],
     serverForm: ["Server name is required"],
     channelForm: ["Channel name is required"]
-       
+  },
+  ui: {
+    loading: true/false
+  }
 }   
 ```
