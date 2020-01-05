@@ -4,22 +4,32 @@
     users: {
       10: {
         id: 10,
-        username: CurrySoup,
+        username: "CurrySoup",
+        status: "Online",
         serverIds: [1, 3],
         friendIds: [11]
       },
       11: {
         id: 11,
-        username: NiceSoup,
+        username: "NiceSoup",
+        status: "Away",
         serverIds: [1, 2, 3],
         friendIds: [10, 12]
       },
       12: {
         id: 12,
-        username: SoupPurrMan,
+        username: "SoupPurrMan",
+        status: "Do Not Disturb",
         serverIds: [1]
         friendIds: [10]
       },
+      13: {
+        id: 13,
+        username: "I Like Soup",
+        status: "Offline",
+        serverIds: [],
+        friendIds: []
+      }
     },
     servers: {
       1: {
@@ -100,8 +110,8 @@
     currentUserId: 10
   },
   errors: {
-    signup: ["Username has already been taken"],
-    login: ["Incorrect Username and/or Password"],
+    signup: ["Username has already been taken", "Email has already been used", "Password length is too short (minimum 6)"],
+    login: ["Incorrect Email and/or Password"],
     serverForm: ["Server name is required"],
     channelForm: ["Channel name is required"]
   },
