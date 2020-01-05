@@ -92,7 +92,7 @@
 
 | Column Name  | Data Type | Details                        |
 | -----------  |:---------:| ------------------------------:|
-| id           | text      | not null                       |
+| id           | integer   | not null                       |
 | message_id   | integer   | not null, foreign key          |
 | recipient_id | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
