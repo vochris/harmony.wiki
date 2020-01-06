@@ -32,11 +32,12 @@
 | ----------- |:---------:| ------------------------------:|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null, indexed, unique      |
-| owner_id    | integer   | not null, foreign key          |
+| owner_id    | integer   | foreign key                    |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * index on `name, unique: true`
 * `owner_id` references `Users`
+* **Note:** `owner_id` can be null in the case of private servers
 
 ## `Affiliations`
 | Column Name | Data Type | Details                        |
@@ -94,7 +95,7 @@
 | -----------  |:---------:| ------------------------------:|
 | id           | integer   | not null                       |
 | message_id   | integer   | not null, foreign key          |
-| recipient_id | integer   | not null, indexed, foreign key |
+| server_id    | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 * index on `recipient_id`
