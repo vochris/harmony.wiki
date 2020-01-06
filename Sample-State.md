@@ -7,6 +7,7 @@
         username: "CurrySoup",
         status: "Online",
         serverIds: [1, 3],
+        directMessages: [],
         friendIds: [11]
       },
       11: {
@@ -49,6 +50,12 @@
         name: "School and Stuff",
         userIds: [10, 11],
         ownerId: 10
+      },
+      4: {
+        id: 4,
+        name: "DM between CurrySoup & NiceSoup",
+        userIds: [10, 11],
+        ownerId: null
       }
     },
     messages: {
@@ -83,27 +90,37 @@
         id: 30,
         name: "General",
         type: "Text",
-        serverId: 1
+        serverId: 1,
+        messageIds: [1200, 1201, 1202]
       },
       31: {
         id: 31,
         name: "Game",
         type: "Voice",
         serverId: 1,
-        messages
+        messageIds: null
       },
       30: {
         id: 32,
         name: "Study and Chill",
         type: "Voice",
-        serverId: 3
+        serverId: 3,
+        messageIds: null
       },
       33: {
         id: 33,
         name: "Hello World!",
         type: "Text",
-        server_id: 2
+        server_id: 2,
+        messageIds: []
       },
+    },
+    directMessages: {
+      120: {
+        id: 120,
+        messageIds: [1203, 1204]
+        serverId: 4
+      }
     }
   },
   session: {
