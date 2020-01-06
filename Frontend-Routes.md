@@ -4,8 +4,14 @@ The components and routes are organized as follows:
 
 * `Root`
   * `App`
-  * **Main Component Goes Here**
-  * Footer
+    * `/servers`
+      * `ServerIndex` (sidebar #1)
+    * `servers/@me`
+      * `DirectMessageIndex` (sidebar #2)
+    * `servers/:serverId`
+      * `ServerIndexItem` and `ChannelIndex` (sidebar #2)
+    * **Main Component Goes Here**
+    * Footer
 
 The following routes, defined in `App`, will render components between the two `sidebars` and `Footer`.
 
@@ -15,14 +21,8 @@ The following routes, defined in `App`, will render components between the two `
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/servers`
-  * `ServerIndex` (sidebar #1)
-* `servers/@me`
-  * `DirectMessageIndex` (sidebar #2)
 * `servers/@me/:dmId`
   * `DirectMessageIndexItem`
-* `servers/:serverId`
-  * `ServerIndexItem` and `ChannelIndex` (sidebar #2)
 * `servers/:serverId/new` (tentative)
   * `ServerForm`
 * `servers/:serverId/edit` (tentative)
