@@ -4,7 +4,7 @@ _Harmony_, a Discord clone, is a voice and text chat application that allows use
 
 ### 1. Hosting on Heroku (01/06/2020)
 
-### 2. New account creation, login, and guest/demo login (01/06/2019, 1 day)
+### 2. New account creation, login, and guest/demo login (01/06/2020, 1 day)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use all features without logging in
