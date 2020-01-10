@@ -57,7 +57,6 @@
 | ----------- |:---------:| ------------------------------:|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null, indexed, unique      |
-| type        | string    | not null                       |
 | server_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
