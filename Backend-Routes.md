@@ -6,6 +6,9 @@
 ## `Users`
 * `GET /api/users/user` - show current user's information
 * `POST /api/users` - sign up
+* `GET /api/users/find` - find a user by their username
+* `PATCH /api/users/:userId` - edit an existing user
+* `DELETE /api/users/:userId` - delete an existing user
 
 ## `Session`
 * `POST /api/session` - log in
@@ -19,20 +22,24 @@
 * `DELETE /api/servers/:serverId` - delete an existing server
 
 ## `Channels`
-* `GET /api/servers/:serverId/channels` - shows all channels affiliated with a server
-* `GET /api/servers/:serverId/channels/:channelId` - shows a channel and its content
-* `POST /api/servers/:serverId/channels` - create a new channel
-* `PATCH /api/servers/:serverId/channel/:channelId` - edit an existing channel
-* `DELETE /api/servers/:serverId/channel/:channelId` - delete an existing channel
+* `GET /api/channels` - shows all channels affiliated with a server
+* `GET /api/channels/:channelId` - shows a channel and its content
+* `POST /api/channels` - create a new channel
+* `PATCH /api/channel/:channelId` - edit an existing channel
+* `DELETE /api/channel/:channelId` - delete an existing channel
 
 ## `Messages`
-* `GET /api/servers/:serverId/channels/:channelId/messages` - shows all messages affiliated with a server
-* `POST /api/servers/:serverId/channels/:channelId/messages` - write a new message
-* `PATCH /api/servers/:serverId/channels/:channelId/messages/:messageId` - edit an existing message (only current user can edit their own message)
-* `DELETE /api/servers/:serverId/channels/:channelId/messages/:messageId` - delete an existing message (only current user can delete their own message. Server owners can delete any message)
+* `GET /api/messages` - shows all messages affiliated with a server
+* `POST /api/messages/:messageId` - write a new message
+* `PATCH /api/messages/:messageId` - edit an existing message
+* `DELETE /api/messages/:messageId` - delete an existing message
+
+## `Affiliations`
+* `POST /api/affiliations` - creates a link between a user and a server
+* `DELETE /api/affiliations/` - deletes a link between a user and a server
 
 ## `Direct Messages`
 * `GET /api/directmessages` - show all direct messages
 * `POST /api/directmessages` - create a new message
-* `PATCH /api/directmessages/:directmessageId` - edit an existing message (only current user can edit their own message)
-* `DELETE /api/directmessages/:directmessageId` - delete an existing message (only current user can delete their own message)
+* `PATCH /api/directmessages/:directmessageId` - edit an existing message
+* `DELETE /api/directmessages/:directmessageId` - delete an existing message
