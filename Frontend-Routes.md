@@ -15,26 +15,30 @@ The following routes, defined in `App`, will render components in the main compo
 * `/signup`
   * `SessionForm`
 * `/servers/@me`
-  * Home
-    * PrivateServerIndex
-      * PrivateServerIndexItem
+  * `Interface`
+    * `ServerIndex`
+      * `ServerIndexItem`
+    * `PrivateServerIndex`
+      * `PrivateServerIndexItem`
+    * `FriendIndex`
+      * `FriendIndexItem`
 * `/servers/:serverId/:channelId`
-  * Home
-    * ServerIndex
-      * ServerIndexItem
-    * ServerShow
-      * ChannelIndex
-        * ChannelIndexItem
-    * EditUser
-    * MainContent
-      * MessageIndex
-        * MessageIndexItem
-      * UserIndex
-        * UserIndexItem
+  * `Interface`
+    * `ServerIndex`
+      * `ServerIndexItem`
+    * `ServerShow`
+      * `ChannelIndex`
+        * `ChannelIndexItem`
+      * `EditUser`
+      * `MessageIndex`
+        * `MessageIndexItem`
+      * `UserIndex`
+        * `UserIndexItem`
 * `/servers/@me/:serverId`
-  * Home
-    * PrivateServerIndex
-      * PrivateServerIndexItem
-    * MainContent
-      * MessageIndex
-        * MessageIndexItem
+  * `Interface`
+    * `PrivateServerIndex`
+      * `PrivateServerIndexItem`
+    * `EditUser`
+    * `ServerShow`
+      * `MessageIndex`
+        * `MessageIndexItem`
